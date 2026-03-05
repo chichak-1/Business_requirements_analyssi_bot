@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+    <h1>Generated Business Document</h1>
+    
+    {% for section_name, content in results.items() %}
+        <h2>{{ section_name.replace("_", " ").title() }}</h2>
+        <p>{{ content }}</p>
+        <hr>
+    {% endfor %}
+
+    <a href="/">Go Back</a>
+</body>
+</html>
